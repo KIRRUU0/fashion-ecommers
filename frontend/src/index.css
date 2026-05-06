@@ -1,0 +1,327 @@
+:root {
+  --primary: #000000;
+  --secondary: #2563eb;
+  --bg: #ffffff;
+  --bg-secondary: #f8fafc;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #f1f5f9;
+  --radius-sm: 0.75rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background-color: var(--bg);
+  line-height: 1.5;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+/* Navbar */
+.navbar {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Cart Badge */
+.cart-link {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ff3b30;
+  color: white;
+  font-size: 0.65rem;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  box-shadow: 0 2px 5px rgba(255, 59, 48, 0.3);
+  border: 2px solid white;
+}
+
+/* User Menu */
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--border);
+}
+
+.user-profile-link {
+  color: #1e293b !important;
+  opacity: 1 !important;
+}
+
+.logout-btn {
+  background: #fee2e2;
+  border: none;
+  color: #ef4444;
+  font-weight: 800;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: #fecaca;
+  transform: scale(1.05);
+}
+
+/* Search Dropdown */
+.search-dropdown {
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12) !important;
+    border: none !important;
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #000;
+  text-decoration: none;
+  letter-spacing: -1.2px;
+  transition: opacity 0.2s;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logo span {
+  color: var(--primary);
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 0.875rem;
+  transition: all 0.25s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.8;
+}
+
+.nav-link i {
+  font-size: 1.25rem;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+/* Buttons */
+.btn-primary {
+  background: #000;
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 1rem;
+  border: none;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+  background: #111;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Products Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: 100%;
+}
+
+/* HORIZONTAL SCROLL OPTIMIZATION */
+.products-grid.horizontal {
+    display: flex;
+    overflow-x: auto;
+    gap: 1.5rem;
+    padding: 0.5rem 0 2rem 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    cursor: grab;
+}
+
+.products-grid.horizontal:active {
+    cursor: grabbing;
+}
+
+.products-grid.horizontal::-webkit-scrollbar {
+    display: none;
+}
+
+.products-grid.horizontal .product-card {
+    min-width: 320px;
+    max-width: 320px;
+    flex-shrink: 0;
+}
+
+/* Product Card */
+.product-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+}
+
+.image-container {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--bg-secondary);
+  border-radius: 2rem;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease-in-out;
+}
+
+.product-card:hover .image-container img {
+  transform: scale(1.08);
+}
+
+/* Badges */
+.badge {
+  position: absolute;
+  top: 1.25rem;
+  left: 1.25rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+  padding: 0.6rem 1.2rem;
+  border-radius: 1rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  z-index: 10;
+}
+
+/* Search Input */
+.search-input {
+    transition: all 0.3s;
+}
+
+.search-input:focus {
+    width: 350px !important;
+    background: white !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Section Spacing */
+.home-page section {
+    margin-bottom: 5rem;
+}
+
+.home-page section:last-child {
+    margin-bottom: 8rem;
+}
+
+/* Summary Card */
+.summary-card {
+    background: white;
+    border-radius: 2.5rem;
+    border: 1px solid var(--border);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+}
+
+/* Checkout */
+.payment-option {
+    padding: 1.75rem;
+    border-radius: 1.5rem;
+    border: 2px solid var(--border);
+    transition: all 0.25s;
+}
+
+.payment-option.active {
+    border-color: var(--primary);
+    background: rgba(37, 99, 235, 0.03);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}

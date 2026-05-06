@@ -1,0 +1,22 @@
+export const indonesianCities = [
+    "Jakarta Pusat", "Jakarta Utara", "Jakarta Timur", "Jakarta Selatan", "Jakarta Barat",
+    "Surabaya", "Bandung", "Medan", "Bekasi", "Tangerang", "Tangerang Selatan",
+    "Depok", "Semarang", "Palembang", "Makassar", "South Tangerang", "Batam",
+    "Bandar Lampung", "Bogor", "Padang", "Pekanbaru", "Malang", "Samarinda",
+    "Tasikmalaya", "Pontianak", "Banjarmasin", "Denpasar", "Serang", "Jambi",
+    "Balikpapan", "Surakarta", "Cimahi", "Manado", "Kupang", "Jayapura",
+    "Mataram", "Yogyakarta", "Cilegon", "Ambon", "Bengkulu", "Palu", "Kendari",
+    "Sukabumi", "Cirebon", "Pekalongan", "Kediri", "Pematangsiantar", "Tegal",
+    "Sorong", "Binjai", "Dumai", "Palangkaraya", "Banda Aceh", "Singkawang",
+    "Probolinggo", "Padang Sidempuan", "Lubuklinggau", "Bitung", "Batu",
+    "Pangkalpinang", "Tanjungpinang", "Banjar Baru", "Tarakan", "Lhokseumawe",
+    "Pasuruan", "Ternate", "Banjar", "Palopo", "Prabumulih", "Salatiga",
+    "Metro", "Bau-Bau", "Gunungsitoli", "Bontang", "Tanjung Balai", "Tebing Tinggi",
+    "Parepare", "Langsa", "Pagar Alam", "Madiun", "Payakumbuh", "Bukittinggi",
+    "Kotamobagu", "Bima", "Sibolga", "Pariaman", "Tual", "Sungai Penuh",
+    "Padang Panjang", "Sabang", "Subulussalam", "Sintang", "Ketapang", "Sidoarjo",
+    "Gresik", "Mojokerto", "Banyuwangi", "Jember", "Bondowoso", "Situbondo",
+    "Lumajang", "Malang", "Pasuruan", "Probolinggo", "Blitar", "Kediri",
+    "Tulungagung", "Trenggalek", "Ponorogo", "Pacitan", "Magetan", "Ngawi",
+    "Madiun", "Nganjuk", "Bojonegoro", "Tuban", "Lamongan"
+];
